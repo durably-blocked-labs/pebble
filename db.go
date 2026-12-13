@@ -1516,11 +1516,11 @@ func (d *DB) NewSnapshot() *Snapshot {
 		panic(err)
 	}
 
-	d.mu.Lock()
 	s := &Snapshot{
 		db:     d,
 		seqNum: d.mu.versions.visibleSeqNum.Load(),
 	}
+	d.mu.Lock()
 	d.mu.snapshots.pushBack(s)
 	d.mu.Unlock()
 	return s
