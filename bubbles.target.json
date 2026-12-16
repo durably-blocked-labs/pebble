@@ -1,0 +1,4 @@
+{
+  "package": ".",
+  "model_inputs": ["batch.go", "bubbles_test.go"]
+}
