@@ -361,7 +361,7 @@ func TestMemTableConcurrentDeleteRange(t *testing.T) {
 					count++
 				}
 				if j+1 != count {
-					t.Fatalf("%d: expected %d tombstones, but found %d", i, j+1, count)
+					t.Errorf("%d: expected %d tombstones, but found %d", i, j+1, count)
 				}
 			}
 		}(i)
