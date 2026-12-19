@@ -1,0 +1,4 @@
+{
+  "package": "./objstorage/objstorageprovider",
+  "model_inputs": ["objstorage/objstorageprovider/bubbles_test.go", "objstorage/objstorageprovider/provider.go", "objstorage/objstorageprovider/vfs.go"]
+}
